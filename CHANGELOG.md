@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.38.0] - 2026-11-23
+
+### Changed
+
+- AI migration to Firebase prompt templates.
+
+## [4.37.2] - 2026-11-18
+
+### Added
+
+- Popup when Update Available for better user experience.
+
+### Fixed
+
+- App Check initialization to use AI capabilities.
+
 ## [4.36.2] - 2026-11-06
 
 ### Added
@@ -32,7 +48,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Removed
 
-- Hugger Contacts feature and access to Device contacts
+- Hugger Contacts feature and access to Device contacts.
 
 ## [4.35.0] - 2026-10-25
 
